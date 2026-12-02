@@ -276,6 +276,9 @@ dependencies = [
 deploy = [
     { name = "gunicorn" },
 ]
+renovate = [
+    { name = "lockly" },
+]
 
 [package.metadata]
 requires-dist = [
@@ -293,6 +296,7 @@ requires-dist = [
 
 [package.metadata.requires-dev]
 deploy = [{ name = "gunicorn" }]
+renovate = [{ name = "lockly" }]
 
 [[package]]
 name = "itsdangerous"
@@ -340,6 +344,15 @@ dependencies = [
 sdist = { url = "https://europe-west3-python.pkg.dev/zeitonline-engineering/pypi-zon/jsonschema-specifications/jsonschema_specifications-2025.9.1.tar.gz", hash = "sha256:b540987f239e745613c7a9176f3edb72b832a4ac465cf02712288397832b5e8d" }
 wheels = [
     { url = "https://europe-west3-python.pkg.dev/zeitonline-engineering/pypi-zon/jsonschema-specifications/jsonschema_specifications-2025.9.1-py3-none-any.whl", hash = "sha256:98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe" },
+]
+
+[[package]]
+name = "lockly"
+version = "0.1.0"
+source = { registry = "https://europe-west3-python.pkg.dev/zeitonline-engineering/pypi-zon/simple/" }
+sdist = { url = "https://europe-west3-python.pkg.dev/zeitonline-engineering/pypi-zon/lockly/lockly-0.1.0.tar.gz", hash = "sha256:04b64b474f87c255dcb47441e4383e68db815a2227a98a3bc2c2ddb03bbaf098" }
+wheels = [
+    { url = "https://europe-west3-python.pkg.dev/zeitonline-engineering/pypi-zon/lockly/lockly-0.1.0-py3-none-any.whl", hash = "sha256:06b6d433bae03f97ef70dfc4d21df59dace8205bf83e153fb9d56c2cf86d346c" },
 ]
 
 [[package]]

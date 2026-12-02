@@ -23,7 +23,7 @@ requires-python = ">= 3.13"
 
 [dependency-groups]
 deploy = ["gunicorn"]
-
+renovate = ["lockly"]
 
 [build-system]
 requires = ["uv_build"]

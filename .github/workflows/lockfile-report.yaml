@@ -1,0 +1,16 @@
+name: Lockfile Report
+
+on:
+  pull_request:
+
+jobs:
+  report:
+    uses: zeitonline/gh-action-workflows/.github/workflows/lockfile-report.yaml@8f76bc56f246dfd3d46038ed142b8f58983bca1c # 4.11.0
+    with:
+      python-version: docker
+      baseproject-name: httpbin
+      baseproject-environment: production
+      setup-command: |
+        env UV_INDEX_PYPI_ZON_USERNAME="oauth2accesstoken" \
+            UV_INDEX_PYPI_ZON_PASSWORD="$GCLOUD_TOKEN" \
+                uv sync --frozen --only-group renovate
