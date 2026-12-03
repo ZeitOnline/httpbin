@@ -36,7 +36,6 @@ jobs:
           context: .
           tags: ${{secrets.GAR_DOCKER_REGISTRY}}/${{env.project}}:${{github.sha}}
           push: true
-          cache-from: type=gha
           secrets: |
             GCLOUD_TOKEN=${{steps.baseproject.outputs.gcloud_access_token}}
 

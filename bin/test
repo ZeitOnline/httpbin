@@ -16,7 +16,7 @@ fi
 image=$(awk -F= '/org.opencontainers.image.name/ { print $2 }' < Dockerfile)
 image="${image}:testing"
 if [[ -n "$CI" ]]; then
-    opts='--cache-from type=gha --cache-to type=gha,mode=max'
+    opts=''
 else
     opts='--quiet'
 fi
