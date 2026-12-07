@@ -5,6 +5,10 @@ metadata:
 spec:
   parentRefs:
     - kind: Gateway
+      name: envoy-fastly
+      namespace: cluster-infra-envoy-gateway
+      sectionName: https
+    - kind: Gateway # BBB
       name: https-lb-fastly-gateway
       namespace: cluster-infra-https-lb-fastly
       sectionName: https
